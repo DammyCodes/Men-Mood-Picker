@@ -8,6 +8,47 @@
 </head>
 <body>
     
+     <div class="body-container">
+        <!-- THE HEADER SECTION -->
+        <div class="header">
+            <div class="header-left">
+                <img src="images/man.png">
+            </div>
+            <div class="header-right">
+                <p>Purrfect Gentleman...</p>
+                <h2>Meme Picker</h2>
+            </div>
+        </div>
+
+        <!-- THE MAIN SECTION -->
+        <div class="main">
+            <h3>Select Your Current Emotion</h3>
+            <div class="emotion-container">
+                <!-- inject emotions into the container with javaScript -->
+                <div class="emotions">
+                    <p class="emotion">
+                        <label>moody</label>
+                        <input type="radio" name="emotion-radio">
+                    </p>
+
+                    <p class="emotion">
+                        <label>insomniac</label>
+                        <input type="radio" name="emotion-radio">
+                    </p>
+
+                    <p class="emotion">
+                        <label>confused</label>
+                        <input type="radio" name="emotion-radio">
+                    </p>
+                </div>
+            </div>
+            <div class="animated-gif">
+                <label>Animated GIFs only</label>
+                <input type="checkbox">
+            </div>
+            <button id="img-btn">Get Image</button>
+        </div>
+     </div>
 
     <script src="script files/index.js" type="module"></script>
 </body>

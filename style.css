@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body-container {
+    font-family: "Inter", sans-serif;
+    min-height: 90vh;
+    max-width: 600px;
+    height: auto;
+    border: 2px solid wheat;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+/* HEADER SECTION */
+
+.header {
+    background-color: #453B3F;
+    color: #837575;
+    padding-left: 15%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.header img {
+    width: 100px;
+    margin-top: 10px;
+    background: transparent;
+}
+
+.header-right h2 {
+    font-size: 30px;
+}
+
+/* MAIN SECTION */
+.main {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.main h3 {
+    font-weight: bolder;
+}
+
+.emotion-container {
+    border: 1px solid #999999;
+    border-bottom: none;
+    width: 40%;
+    border-radius: 3px;
+}
+
+.emotion {
+    border-bottom: 1px solid #999999;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    
+}
+
+.main button {
+    font-weight: inherit;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 7px;
+    border: none;
+    background-color: #443C3E;
+    color: #8D7E7D;
+    cursor: pointer;
+}
