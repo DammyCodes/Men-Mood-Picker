@@ -7,6 +7,7 @@
 }
 
 .body-container {
+    position: relative;
     font-family: "Inter", sans-serif;
     min-height: 90vh;
     max-width: 600px;
@@ -17,6 +18,7 @@
     top: 0;
     bottom: 0;
     margin: auto;
+   
 }
 
 /* HEADER SECTION */
@@ -68,7 +70,10 @@
     display: flex;
     justify-content: space-between;
     padding: 5px;
-    
+}
+
+input[type="radio"] {
+    cursor: pointer;
 }
 
 .main button {
@@ -80,4 +85,57 @@
     background-color: #443C3E;
     color: #8D7E7D;
     cursor: pointer;
+}
+
+.highlight {
+    background-color: pink;
+    color: hotpink;
+}
+
+input[type="radio"]:checked {
+    accent-color: hotpink;
+}   
+
+.modal {
+    position: absolute;
+    background-color: rgb(62, 42, 18);
+    width: 70%;
+    height: 75%;
+    margin: 50px;
+    top: 20%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    display: none;
+    flex-direction: column;
+   
+}
+
+.modal-btn-div {
+    text-align: right;
+   
+}
+
+.modal-btn {
+    width: 30px;
+    padding: 7px;
+    border-radius: 50%;
+    border: none;
+    margin: 10px;
+    font-size: large;
+    cursor: pointer;
+}
+
+.modal-inner {
+    background-color: #9e2958;
+    width: 80%;
+    height: 60%;
+    align-self: center;
+    margin-top: 5%;
+}
+
+.modal-inner img {
+    width: 100%;
+    height: 100%;
 }
